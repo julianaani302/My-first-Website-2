@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Website</title>
+</head>
+
+<body style="font-family: Arial; text-align: center; padding-top: 40px;">
+  <h1>🎉 My First Website</h1>
+  <p>Click the button to see a fun fact</p>
+
+  <button onclick="showFact()">Show Fun Fact</button>
+
+  <p id="fact" style="margin-top: 20px; font-weight: bold;"></p>
+
+  <script>
+    const facts = [
+      "Honey never spoils.",
+      "Bananas are berries.",
+      "Octopuses have three hearts.",
+      "A day on Venus is longer than a year on Venus.",
+      "Some turtles can breathe through their butts."
+    ];
+
+    function showFact() {
+      const randomIndex = Math.floor(Math.random() * facts.length);
+      document.getElementById("fact").innerText = facts[randomIndex];
+    }
+  </script>
+
+</body>
+</html>
